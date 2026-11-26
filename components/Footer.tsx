@@ -19,7 +19,7 @@ const Footer = () => {
             <Logo />
             <SubText className="text-sm text-gray-600">
               Découvrez les collections de mobilier soigneusement sélectionnées chez Trustshop, qui
-              allient style et confort pour embellir vos intérieurs. Deploiement test du 27 Novembre
+              allient style et confort pour embellir vos intérieurs.
             </SubText>
             <SocialMedia
               className="text-darkColor/60"
